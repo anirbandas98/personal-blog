@@ -1,0 +1,11 @@
+server:
+  port: ${SERVER_PORT:8080}
+
+spring:
+  data:
+    mongodb:
+      uri: mongodb://${MONGO_HOST}:${MONGO_PORT}/${MONGO_DB}
+
+jwt:
+  secret: ${JWT_SECRET:oYQ7xkeimD8rK4mPBjZKJw5u3oN5qhzP8wYqsmU5V3z9nGuE1C2Hgk2kLQ==}
+  expirationMs: ${JWT_EXPIRATION:86400000}
