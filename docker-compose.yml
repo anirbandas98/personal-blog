@@ -20,8 +20,7 @@ services:
       SERVER_PORT: 8080
       MONGO_HOST: mongo
       MONGO_PORT: 27017
-      MONGO_DB: personal_blog
-      JWT_SECRET: "oYQ7xkeimD8rK4mPBjZKJw5u3oN5qhzP8wYqsmU5V3z9nGuE1C2Hgk2kLQ=="  # Base64-encoded, >= 256 bits
+      MONGO_DB: blog
       JWT_EXPIRATION: 86400000
     depends_on:
       - mongo
@@ -36,8 +35,7 @@ services:
       SERVER_PORT: 8081
       MONGO_HOST: mongo
       MONGO_PORT: 27017
-      MONGO_DB: personal_blog
-      JWT_SECRET: "oYQ7xkeimD8rK4mPBjZKJw5u3oN5qhzP8wYqsmU5V3z9nGuE1C2Hgk2kLQ=="  # must match auth-service
+      MONGO_DB: blog
       JWT_EXPIRATION: 86400000
     depends_on:
       - mongo
